@@ -1,1 +1,1 @@
-Welcome to the market-early wiki!
+![Market early logo](https://github.com/f-lab-edu/market-early/blob/develop/image/market-early-logo.webp)
