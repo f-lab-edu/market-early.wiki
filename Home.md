@@ -1,1 +1,1 @@
-<img src="https://github.com/f-lab-edu/market-early/blob/develop/image/market-early-logo.webp" alt="market-early-logo" width="500" height="500">
+<img src="https://github.com/f-lab-edu/market-early/blob/develop/image/market-early-logo.webp" alt="market-early-logo" height="500">
